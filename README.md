@@ -1,0 +1,60 @@
+# 🔎 Awesome Agent Search Tools
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-20-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools)
+
+A curated list of search tools for AI agents - Exa, Tavily, Parallel, Brave Search API and more search APIs, SERP APIs and search-and-extract tools that give AI agents live web results.
+
+## Why This List
+
+AI agents need fresh facts from the live web, not just what a model memorised in training. Search tools for AI agents are the APIs an agent calls to search the web and get back ranked results and page content it can reason over. This list keeps it simple: 20 agent search tools, covering agent-first search APIs, search-and-extract tools, and SERP APIs. Browser automation tools and general web scrapers with no search do not fit this list. Each entry is one line: name, what it does, and link.
+
+## Contents
+
+- Agent-First Search APIs
+- Search and Extract Tools
+- SERP APIs
+- Contributing
+- License
+
+## Agent-First Search APIs
+
+| Tool | What it does |
+| --- | --- |
+| [Exa](https://exa.ai) | Search engine and API built for AI agents, with its own web index and semantic search. |
+| [Tavily](https://tavily.com) | Search API built for AI agents and research workflows, with search, extract and crawl. |
+| [Parallel](https://parallel.ai) | Web search and research APIs for AI agents, built around natural-language objectives. |
+| [Linkup](https://www.linkup.so) | Web search API that connects AI agents and apps to live, sourced web results. |
+| [Perplexity Sonar](https://docs.perplexity.ai) | Search-grounded answer APIs from Perplexity that return cited answers for agents. |
+| [Brave Search API](https://brave.com/search/api/) | Search API on Brave's own independent web index, made for AI apps and agents. |
+| [You.com API](https://you.com) | Web search API for AI agents and apps, with search and research endpoints. |
+| [Valyu](https://www.valyu.ai) | Search API for AI agents over web and proprietary data sources. |
+
+## Search and Extract Tools
+
+| Tool | What it does |
+| --- | --- |
+| [Firecrawl](https://www.firecrawl.dev) | Search, scrape and crawl API that returns clean, LLM-ready page content for agents. |
+| [Jina AI](https://jina.ai) | Reader and search APIs that turn web pages and search results into LLM-ready text. |
+| [Spider](https://spider.cloud) | Web crawling and scraping API for AI agents, with search and extraction. |
+| [Crawl4AI](https://github.com/unclecode/crawl4ai) | Open-source crawler that turns web pages into clean markdown for LLM apps and agents. |
+| [SearXNG](https://docs.searxng.org) | Open-source, self-hosted metasearch engine you can run as a search backend for agents. |
+| [Marginalia Search](https://www.marginalia.nu) | Independent search engine with its own index, focused on the non-commercial web. |
+
+## SERP APIs
+
+| Tool | What it does |
+| --- | --- |
+| [Serper](https://serper.dev) | Fast Google search results API that returns structured SERP data as JSON. |
+| [SerpApi](https://serpapi.com) | Search results API covering Google and many other search engines as structured JSON. |
+| [SearchApi](https://www.searchapi.io) | Real-time search results API for Google, Bing, YouTube and other engines. |
+| [Bright Data SERP API](https://brightdata.com) | SERP API that collects structured search results at scale. |
+| [Oxylabs SERP Scraper API](https://oxylabs.io) | API that returns structured search engine results from major search engines. |
+| [Mojeek Search API](https://www.mojeek.com/services/search/web-search-api/) | Web search API on Mojeek's own independent index. |
+
+## Contributing
+
+Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first: one clean line per entry, a real link that loads, and only search tools for AI agents.
+
+## License
+
+[CC0-1.0](LICENSE) - free to use, copy and share.
