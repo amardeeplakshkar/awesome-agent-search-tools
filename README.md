@@ -1,12 +1,12 @@
 # 🔎 Awesome Agent Search Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-29-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-30-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools)
 
 A curated list of search tools for AI agents - Exa, Tavily, Parallel, Brave Search API and more search APIs, SERP APIs and search-and-extract tools that give AI agents live web results.
 
 ## Why This List
 
-AI agents need fresh facts from the live web, not just what a model memorised in training. Search tools for AI agents are the APIs an agent calls to search the web and get back ranked results and page content it can reason over. This list keeps it simple: 29 agent search tools, covering agent-first search APIs, search-and-extract tools, and SERP APIs. Browser automation tools and general web scrapers with no search do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents need fresh facts from the live web, not just what a model memorised in training. Search tools for AI agents are the APIs an agent calls to search the web and get back ranked results and page content it can reason over. This list keeps it simple: 30 agent search tools, covering agent-first search APIs, search-and-extract tools, and SERP APIs. Browser automation tools and general web scrapers with no search do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
@@ -45,6 +45,7 @@ AI agents need fresh facts from the live web, not just what a model memorised in
 | [Marginalia Search](https://www.marginalia.nu) | Independent search engine with its own index, focused on the non-commercial web. |
 | [TinySearch](https://github.com/TinySuiteHQ/TinySearch) | Open-source local web search and research layer for agents over MCP, with no account or API key needed. |
 | [Context.dev](https://www.context.dev/) | Search, scrape and crawl API for AI agents that returns clean Markdown or structured JSON, with keyless search and scrape to start. |
+| [Agent Reach](https://github.com/Panniantong/Agent-Reach) | Free MIT CLI plus agent skill that lets any coding agent search and read X, Reddit, YouTube, GitHub, Bilibili and more platforms it cannot reach on its own, with no API fees |
 
 ## SERP APIs
 
