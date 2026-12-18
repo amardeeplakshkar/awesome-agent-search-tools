@@ -1,8 +1,8 @@
 # 🔎 Awesome Agent Search Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-30-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-31-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools)
 
-A curated list of 30 search tools for AI agents - Exa, Tavily, Parallel, Brave Search API and more search APIs, SERP APIs and search-and-extract tools that give AI agents live web results. Every entry is verified before listing.
+A curated list of 31 search tools for AI agents - Exa, Tavily, Parallel, Brave Search API and more search APIs, SERP APIs and search-and-extract tools that give AI agents live web results. Every entry is verified before listing.
 
 ## Why This List
 
@@ -10,7 +10,7 @@ AI agents need fresh facts from the live web, not just what a model memorised in
 
 ## Contents
 
-- [Agent-First Search APIs (12)](#agent-first-search-apis)
+- [Agent-First Search APIs (13)](#agent-first-search-apis)
 - [Search and Extract Tools (9)](#search-and-extract-tools)
 - [SERP APIs (9)](#serp-apis)
 - [Related Lists](#related-lists)
@@ -33,6 +33,7 @@ AI agents need fresh facts from the live web, not just what a model memorised in
 | [Keenable](https://keenable.ai) | Independent web search and fetch API for AI agents, free without a key or with 100,000 free requests a month. |
 | [Octen](https://octen.ai) | Real-time web search API for AI agents with ranked results, news, business and place lookup, URL extraction and agent skills for Claude Code, Cursor and Codex. |
 | [TinyFish](https://www.tinyfish.ai/) | Web search and fetch APIs for AI agents with a free daily allowance, news and research-paper modes, SDKs and an MCP server. |
+| [Ateve](https://ateve.ai) | Search API built for AI agents with ranked results, snippets and page fetch, free with 1,000 searches and 1,000 fetches a day and no card. |
 
 ## Search and Extract Tools
 
