@@ -2,7 +2,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-30-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools)
 
-A curated list of search tools for AI agents - Exa, Tavily, Parallel, Brave Search API and more search APIs, SERP APIs and search-and-extract tools that give AI agents live web results.
+A curated list of 30 search tools for AI agents - Exa, Tavily, Parallel, Brave Search API and more search APIs, SERP APIs and search-and-extract tools that give AI agents live web results. Every entry is verified before listing.
 
 ## Why This List
 
@@ -10,11 +10,12 @@ AI agents need fresh facts from the live web, not just what a model memorised in
 
 ## Contents
 
-- Agent-First Search APIs
-- Search and Extract Tools
-- SERP APIs
-- Contributing
-- License
+- [Agent-First Search APIs (12)](#agent-first-search-apis)
+- [Search and Extract Tools (9)](#search-and-extract-tools)
+- [SERP APIs (9)](#serp-apis)
+- [Related Lists](#related-lists)
+- [Contributing](#contributing)
+- [License](#license)
 
 ## Agent-First Search APIs
 
@@ -31,7 +32,7 @@ AI agents need fresh facts from the live web, not just what a model memorised in
 | [Epochal Live Search](https://epochal.com/blog/introducing-live-search) | Live web search and fetch API for agents over a 200 billion page index, with structured World Data for stocks, crypto, weather and sports. |
 | [Keenable](https://keenable.ai) | Independent web search and fetch API for AI agents, free without a key or with 100,000 free requests a month. |
 | [Octen](https://octen.ai) | Real-time web search API for AI agents with ranked results, news, business and place lookup, URL extraction and agent skills for Claude Code, Cursor and Codex. |
-| [TinyFish](https://www.tinyfish.ai/) | Web search and fetch APIs for AI agents with a free daily allowance, news and research-paper modes, SDKs and an MCP server. | |
+| [TinyFish](https://www.tinyfish.ai/) | Web search and fetch APIs for AI agents with a free daily allowance, news and research-paper modes, SDKs and an MCP server. |
 
 ## Search and Extract Tools
 
@@ -60,6 +61,19 @@ AI agents need fresh facts from the live web, not just what a model memorised in
 | [Decodo](https://decodo.com/web-data-api/search) | Web search API for AI agents that returns organic results as structured JSON, with scrape and crawl on the same key. |
 | [DataForSEO SERP API](https://dataforseo.com/apis/serp-api) | Pay-as-you-go SERP API returning parsed JSON or raw HTML from Google, Bing, YouTube and other engines, with an MCP server for agents. |
 | [cloro](https://cloro.com/) | SERP and AI answers API returning structured JSON from Google, Bing, ChatGPT, Gemini and other AI search engines, with a hosted MCP server for agents. |
+
+## Related Lists
+
+- [Awesome Agent Browser Tools](https://github.com/amardeeplakshkar/awesome-agent-browser-tools) - browser tools that let AI agents browse and automate the web
+- [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - AI coding agents that plan, build, test and ship code
+- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - permanently free LLM APIs
+- [Awesome Remote Coding Agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - control Claude Code, Codex and Cursor from your phone
+- [Awesome Claude Code Agent Skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - agent skills for Claude Code, Codex and Cursor
+- [Awesome Generative UI for Agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - tools that let agents stream live interfaces
+- [Awesome Long-Running AI Agents](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents) - persistent agents that keep working for hours or days
+- [Awesome Local AI Coworkers](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers) - local AI coworkers that run on your own machine
+- [Awesome AI Agent Chatbots](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots) - AI agents inside Discord, Telegram, Slack and WhatsApp
+- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - free AI tools that are not chatbots
 
 ## Contributing
 
