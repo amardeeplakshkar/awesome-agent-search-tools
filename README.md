@@ -6,7 +6,7 @@ A curated list of 31 search tools for AI agents - Exa, Tavily, Parallel, Brave S
 
 ## Why This List
 
-AI agents need fresh facts from the live web, not just what a model memorised in training. Search tools for AI agents are the APIs an agent calls to search the web and get back ranked results and page content it can reason over. This list keeps it simple: 30 agent search tools, covering agent-first search APIs, search-and-extract tools, and SERP APIs. Browser automation tools and general web scrapers with no search do not fit this list. Each entry is one line: name, what it does, and link.
+AI agents need fresh facts from the live web, not just what a model memorised in training. Search tools for AI agents are the APIs an agent calls to search the web and get back ranked results and page content it can reason over. This list keeps it simple: 31 agent search tools, covering agent-first search APIs, search-and-extract tools, and SERP APIs. Browser automation tools and general web scrapers with no search do not fit this list. Each entry is one line: name, what it does, and link.
 
 ## Contents
 
