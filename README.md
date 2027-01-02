@@ -1,8 +1,8 @@
 # 🔎 Awesome Agent Search Tools
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-34-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools/blob/main/LICENSE) [![Entries](https://img.shields.io/badge/Entries-35-blue.svg)](https://github.com/amardeeplakshkar/awesome-agent-search-tools)
 
-A curated list of 34 search tools for AI agents - Exa, Tavily, Parallel, Brave Search API and more search APIs, SERP APIs and search-and-extract tools that give AI agents live web results. Every entry is verified before listing.
+A curated list of 35 search tools for AI agents - Exa, Tavily, Parallel, Brave Search API and more search APIs, SERP APIs and search-and-extract tools that give AI agents live web results. Every entry is verified before listing.
 
 ## Why This List
 
@@ -11,7 +11,7 @@ AI agents need fresh facts from the live web, not just what a model memorised in
 ## Contents
 
 - [Agent-First Search APIs (14)](#agent-first-search-apis)
-- [Search and Extract Tools (10)](#search-and-extract-tools)
+- [Search and Extract Tools (11)](#search-and-extract-tools)
 - [SERP APIs (10)](#serp-apis)
 - [Related Lists](#related-lists)
 - [Contributing](#contributing)
@@ -50,6 +50,7 @@ AI agents need fresh facts from the live web, not just what a model memorised in
 | [Context.dev](https://www.context.dev/) | Search, scrape and crawl API for AI agents that returns clean Markdown or structured JSON, with keyless search and scrape to start. |
 | [Agent Reach](https://github.com/Panniantong/Agent-Reach) | Free MIT CLI plus agent skill that lets any coding agent search and read X, Reddit, YouTube, GitHub, Bilibili and more platforms it cannot reach on its own, with no API fees |
 | [String](https://usestring.ai/) | Web access API for agents with Google search, page fetch as Markdown, and browser use, with keyless search and fetch. |
+| [Diffbot](https://www.diffbot.com) | Web search, extraction, crawl and knowledge graph APIs for AI agents, with a free plan of 10,000 renewable credits a month and no card. |
 
 ## SERP APIs
 
