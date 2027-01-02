@@ -70,14 +70,14 @@ AI agents need fresh facts from the live web, not just what a model memorised in
 
 - [Awesome Agent Browser Tools](https://github.com/amardeeplakshkar/awesome-agent-browser-tools) - 55 browser tools for AI agents
 - [Awesome AI Agents](https://github.com/amardeeplakshkar/awesome-ai-agents) - 53 AI coding agents
-- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - 64 permanently free LLM APIs
+- [Awesome Free LLM APIs](https://github.com/amardeeplakshkar/awesome-free-llm-apis) - 65 permanently free LLM APIs
 - [Awesome Remote Coding Agents](https://github.com/amardeeplakshkar/awesome-remote-coding-agents) - 68 tools to control coding agents from your phone
-- [Awesome Claude Code Agent Skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - 92 agent skills for Claude Code
+- [Awesome Claude Code Agent Skills](https://github.com/amardeeplakshkar/awesome-claude-code-agent-skills) - 96 agent skills for Claude Code
 - [Awesome Generative UI for Agents](https://github.com/amardeeplakshkar/awesome-generative-ui-for-agents) - 27 generative UI tools for agents
 - [Awesome Long-Running AI Agents](https://github.com/amardeeplakshkar/awesome-long-running-ai-agents) - 37 persistent AI agents
-- [Awesome Local AI Coworkers](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers) - 50 local AI coworkers
+- [Awesome Local AI Coworkers](https://github.com/amardeeplakshkar/awesome-local-ai-coworkers) - 52 local AI coworkers
 - [Awesome AI Agent Chatbots](https://github.com/amardeeplakshkar/awesome-ai-agent-chatbots) - 39 AI agents inside messaging apps
-- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - 77 free AI tools
+- [Awesome Free AI Tools](https://github.com/amardeeplakshkar/awesome-free-ai-tools) - 81 free AI tools
 
 ## Contributing
 
